@@ -27,7 +27,7 @@ Add the storage configuration to your Caddyfile:
 ```
 {
     storage enzonix_kv {
-        endpoint "https://region-code.kv.enzonix.com"
+        endpoint "https://kv.enzonix.com"
         namespace "user:db"
         api_key "your-api-key-here"
     }
@@ -60,7 +60,7 @@ Here's a complete example using the kv-database storage with TLS certificates:
     https_port 443
 
     storage enzonix_kv {
-        endpoint "https://region-code.kv.enzonix.com"
+        endpoint "https://kv.enzonix.com"
         namespace "caddy:certificates"
         api_key "{env.KV_DATABASE_API_KEY}"
     }
@@ -77,7 +77,7 @@ example.org, *.example.org {
 
 ## Configuration Options
 
-- `endpoint` (optional): The base URL of your kv-database server. Defaults to `https://region-code.kv.enzonix.com`.
+- `endpoint` (optional): The base URL of your kv-database server. Defaults to `https://kv.enzonix.com`.
 - `namespace` (required): The namespace to use for storing Caddy data. Format: `{user_id}:{database_id}` (e.g., `user1:db1`).
 - `api_key` (required): The API key for authenticating with the kv-database API.
 
