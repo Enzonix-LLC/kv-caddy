@@ -47,7 +47,7 @@ func (s *KVStorage) Provision(ctx caddy.Context) error {
 
 	// Default endpoint if not provided
 	if s.Endpoint == "" {
-		s.Endpoint = "https://us-east-1.kv.enzonix.com"
+		s.Endpoint = "https://kv.enzonix.com"
 	}
 
 	// Ensure endpoint doesn't end with a slash
